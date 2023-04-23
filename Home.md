@@ -1,4 +1,6 @@
-Visit my blog page **[here](https://wp.me/p7ADiC-hdH)** for the crafting recipes and more info on this mod.
+Visit my blog page **[here](https://wp.me/p7ADiC-hdH)** to read the background info on this mod.
+
+For the currency recipes, click [here](https://github.com/toadie-odie/TodeCoins/wiki/Currency).
 
 
 ***
