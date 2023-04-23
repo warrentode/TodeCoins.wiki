@@ -1,12 +1,12 @@
-## Banker
+# Banker
 ![](https://i0.wp.com/artofchaos.blog/wp-content/uploads/2023/01/2023-01-10_12.47.52.png?ssl=1)
-### Coin Press
+## Coin Press
 * 4 Iron Ingots + 2 Polished Deepslate + 3 Planks = 1 Coin Press
 
 ![](https://i0.wp.com/artofchaos.blog/wp-content/uploads/2023/01/2023-01-10_13.16.41.png?ssl=1)
-## Leprechaun
+# Leprechaun
 ![](https://i0.wp.com/artofchaos.blog/wp-content/uploads/2023/01/2023-01-10_12.50.32.png?ssl=1)
-### Pot of Gold
+## Pot of Gold
 * 9 Gold Coin Bags = 1 Pot of Gold
 
 ![](https://i0.wp.com/artofchaos.blog/wp-content/uploads/2023/01/2023-01-10_13.24.25.png?ssl=1)
