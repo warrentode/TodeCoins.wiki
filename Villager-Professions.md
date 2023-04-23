@@ -1,4 +1,3 @@
-# Villager Professions
 ## Banker
 ![](https://i0.wp.com/artofchaos.blog/wp-content/uploads/2023/01/2023-01-10_12.47.52.png?ssl=1)
 ### Coin Press
