@@ -25,6 +25,9 @@ _For those interested in learning alongside us as I work on this project..._
 4. [Master of the Mint](https://en.wikipedia.org/wiki/Master_of_the_Mint)
 5. [Warden of the Mint](https://en.wikipedia.org/wiki/Warden_of_the_Mint)
 6. [Numismatist](https://en.wikipedia.org/wiki/Numismatist)
+_* I had no idea that this was even a thing, on the possible to-do list for Villager profession_
+* [Coin Collecting](https://en.wikipedia.org/wiki/Coin_collecting)
+_* related to the Numismatist, and the boys are on board with the idea of collectible coins in-game_
 7. [engraver](https://www.providentmetals.com/knowledge-center/collectible-coins/famous-american-coin-engravers.html)
 * _It's really fascinating to me how much overlap there is between the minters and the goldsmiths and jewelers throughout this history._
 * on my possible to-do list is to create additional professions to reflect this
