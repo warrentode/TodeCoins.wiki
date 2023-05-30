@@ -101,3 +101,7 @@ _The seasons this mod adds are based on your computer's clock while playing._
 * Christmas coins are available
 * December 1st to December 31st
 * _Numismatist trades for Christmas override the Netherite season trades during this event_
+
+
+***
+_**More collectible coins will be added as I develop this mod further.**_
