@@ -13,4 +13,4 @@ _**These coins were not added to the "forge:piglin_barter_items" tag or the "min
 # Seasonal Event Based Barter Loot
 There is also a seasonal event based loot table that players can receive from as an extra item while bartering with the piglins during these events.
 
-This loot table has a higher chance of dropping the seasonal piglin coins along with the holiday, anniversary, and birthday coins.
+_**This loot table has a higher chance of dropping the seasonal piglin coins along with the holiday, anniversary, and birthday coins.**_
