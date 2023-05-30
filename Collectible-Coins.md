@@ -10,7 +10,9 @@ _All collectible coins can be found in their own creative mode tab._
 
 Collecting all of these coins is now an achievement inside the mod and each coin has its own loot condition.
 
-# Sponsor Anniversary Coins
+# Current List of Collectible Coins
+
+## Sponsor Anniversary Coins
 
 ![AnniversayCoins](https://github.com/toadie-odie/TodeCoins/assets/3997423/54d21af3-432a-416a-8ab4-3528a63b3218)
 
@@ -18,7 +20,7 @@ The Anniversary Coins, one coin for each Patreon sponsor for each year they have
 
 _Available only between January 21st to January 27th!_
 
-# Hero Coins
+## Hero Coins
 
 ![HeroCoins](https://github.com/toadie-odie/TodeCoins/assets/3997423/5012714c-171c-40f3-addd-283a07fd50ca)
 
@@ -26,7 +28,7 @@ The Hero Coin Set, one coin for each season.
 
 _Obtainable as Villager gifts during their corresponding season!_
 
-# Piglin Coins
+## Piglin Coins
 
 ![PiglinCoins](https://github.com/toadie-odie/TodeCoins/assets/3997423/127d58d6-3a59-499b-85e0-2e5f138d679c)
 
@@ -34,7 +36,7 @@ The Piglin Coin Set, one coin for each season.
 
 _Obtainable when bartering with the Nether Gold Coin, or while wearing an already obtained Piglin Coin while bartering, during their corresponding season!_
 
-# Enderman Coins
+## Enderman Coins
 
 ![EndermanCoins](https://github.com/toadie-odie/TodeCoins/assets/3997423/4513f6cc-4820-4ddb-8a1d-7e6112dc598e)
 
