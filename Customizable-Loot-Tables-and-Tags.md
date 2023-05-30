@@ -1,0 +1,1 @@
+All of the loot tables and tags can be customized by following the datapack folder setup shown [_**here**_](https://github.com/toadie-odie/TodeCoins/tree/1.2.9/src/generated/resources/data).
