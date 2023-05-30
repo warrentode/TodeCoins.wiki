@@ -13,3 +13,7 @@
 * 1 Pot of Gold = 9 Gold Coin Bags
 
 ![2023-04-22_22 37 41](https://user-images.githubusercontent.com/3997423/233816534-94ef2886-dde2-46a7-a93c-fe5addc56b0a.png)
+# Numismatist
+![2023-05-30_09 46 16](https://github.com/toadie-odie/TodeCoins/assets/3997423/ce07a4f6-5894-4954-b9af-414e2897b7c5)
+* A unique Wandering Trader type that deals only with collectible coins
+* Trades offered are dependent upon the time of year on the computer clock
