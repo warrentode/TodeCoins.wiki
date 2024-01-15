@@ -18,7 +18,7 @@ Collecting all of these coins is now an achievement inside the mod and each coin
 
 The Anniversary Coins, one coin for each Patreon sponsor for each year they have subscribed.
 
-_Available only between January 21st to January 27th!_
+_Available during the Anniversary Season!_
 
 ## Hero Coins
 
@@ -54,13 +54,9 @@ Various coins have been added to the mod for players to collect. When these coin
 
 ![2023-05-22_16 13 57](https://github.com/toadie-odie/TodeCoins/assets/3997423/015e83f3-f7b5-4aa6-bcd2-0dc41f7ad3ca)
 
-* Lucky Coin provides the Totem of Undying effect while being equipped in the Curio charm slot or while being anywhere in your inventory
-* Lucky Coin also adds +1 to Luck, Fortune I, and Looting I while equipped in the Curio charm slot
-* Receiving discounts from villagers is the effect for equipped Hero Coins and Anniversary Coins by adding to a Charisma attribute.
-* Halloween Coins add the Night Vision effect.
-* Piglin Coins make Piglins neutral while also making other barter loot tables available.
-* Enderman Coins make Enderman neutral when looking at them and also increases movement speed.
-* Birthday Coins and Christmas Coins add the Hero of the Village effect during the Birthday and Christmas seasons.
+* each coin has set of attribute modifiers and a pair of effects they give
+* most of these effects require the coin to be worn to be activated, but a few require the coin to be used manually
+* boss coins have a third bonus effect to make them a bit more special
 
 # Added Seasons
 _The seasons this mod adds are based on your computer's clock while playing._
@@ -89,7 +85,6 @@ _The seasons this mod adds are based on your computer's clock while playing._
 * Birthday coins are available
 * December 19th to December 21st
 * _this mod's birthday is December 20th_
-* _Numismatist trades for Birthday override the Netherite and Christmas season trades during this event_
 
 ## Anniversary Season
 * Anniversary coins are available
