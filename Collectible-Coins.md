@@ -36,6 +36,8 @@ The Piglin Coin Set, one coin for each season.
 
 _Obtainable when bartering with the Nether Gold Coin, or while wearing an already obtained Piglin Coin while bartering, during their corresponding season!_
 
+* _I may change the loot table for the coins being given here soon in light of the fact that time is frozen in the Nether dimension by default, meaning that the seasons do not ever change in there when using the Serene Seasons mod._
+
 ## Enderman Coins
 
 ![EndermanCoins](https://github.com/toadie-odie/TodeCoins/assets/3997423/4513f6cc-4820-4ddb-8a1d-7e6112dc598e)
@@ -43,6 +45,8 @@ _Obtainable when bartering with the Nether Gold Coin, or while wearing an alread
 The Enderman Coin Set, one coin for each season.
 
 _Obtainable as drops from the Enderman during their corresponding season!_
+
+* _same issue and concern here as with the Nether dimension - it's not a problem if the Serene Seasons mod isn't loaded, but it very much is an issue if the mod is since the seasons do not change in the End dimension either due to time not passing by default_
 
 # Effects While Equipped in Curio Charm Slot
 
