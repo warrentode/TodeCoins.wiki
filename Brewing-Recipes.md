@@ -1,3 +1,5 @@
+**All potion recipes can be seen in the JEI menu now**
+
 # Thick Potion
 ![](https://i0.wp.com/artofchaos.blog/wp-content/uploads/2023/01/2023-01-10_11.43.26-1.png?ssl=1)
 _I just wanted to go with something different and unusual with this._
